@@ -11,3 +11,6 @@ dist/
 
 # Past players' emails for linking their accounts (the repo is public)
 data/history/emails.local.json
+
+# Google Form fallback Apps Scripts (contain the private form and sheet ids)
+scripts/google-form/
